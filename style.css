@@ -1,0 +1,38 @@
+.flex {
+    display: flex;
+}
+
+.column {
+    flex-direction: column;
+}
+
+.around {
+    justify-content: space-around;
+}
+
+.w-400 {
+    width: 400px;
+}
+
+.black {
+    background-color: black;
+    color: white;
+}
+
+.r-15 {
+    border-radius: 15px;
+}
+
+body {
+    background-color: coral;
+}
+
+.wrap {
+    flex-wrap: wrap;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+
